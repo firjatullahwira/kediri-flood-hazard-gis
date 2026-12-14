@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "titik_kejadian_banjir_digitasi",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id_titik": "B01", "lokasi": "Genangan Bantaran Bandar Kidul", "nama_kecamatan": "Mojoroto", "tahun_kejadian": 2021, "tinggi_genangan_cm": 65, "kategori": "Tinggi" }, "geometry": { "type": "Point", "coordinates": [ 112.0045, -7.826 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B02", "lokasi": "Genangan Muara Kali Kedak", "nama_kecamatan": "Mojoroto", "tahun_kejadian": 2022, "tinggi_genangan_cm": 80, "kategori": "Tinggi" }, "geometry": { "type": "Point", "coordinates": [ 112.0052, -7.8275 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B03", "lokasi": "Genangan Bandar Lor RT 04", "nama_kecamatan": "Mojoroto", "tahun_kejadian": 2021, "tinggi_genangan_cm": 55, "kategori": "Tinggi" }, "geometry": { "type": "Point", "coordinates": [ 112.0068, -7.812 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B04", "lokasi": "Genangan Campurejo Selatan", "nama_kecamatan": "Mojoroto", "tahun_kejadian": 2022, "tinggi_genangan_cm": 50, "kategori": "Sedang" }, "geometry": { "type": "Point", "coordinates": [ 112.0035, -7.841 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B05", "lokasi": "Genangan Jl. Veteran Mojoroto", "nama_kecamatan": "Mojoroto", "tahun_kejadian": 2021, "tinggi_genangan_cm": 40, "kategori": "Sedang" }, "geometry": { "type": "Point", "coordinates": [ 111.997, -7.8075 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B06", "lokasi": "Genangan Kali Bruno", "nama_kecamatan": "Mojoroto", "tahun_kejadian": 2022, "tinggi_genangan_cm": 60, "kategori": "Tinggi" }, "geometry": { "type": "Point", "coordinates": [ 112.0072, -7.8095 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B07", "lokasi": "Genangan Jl. Dhoho - Pocanan", "nama_kecamatan": "Kota", "tahun_kejadian": 2025, "tinggi_genangan_cm": 45, "kategori": "Tinggi" }, "geometry": { "type": "Point", "coordinates": [ 112.011, -7.8142 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B08", "lokasi": "Genangan Ngronggo Permai", "nama_kecamatan": "Kota", "tahun_kejadian": 2025, "tinggi_genangan_cm": 50, "kategori": "Tinggi" }, "geometry": { "type": "Point", "coordinates": [ 112.0145, -7.8285 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B09", "lokasi": "Genangan Setonopande Bantaran", "nama_kecamatan": "Kota", "tahun_kejadian": 2025, "tinggi_genangan_cm": 55, "kategori": "Tinggi" }, "geometry": { "type": "Point", "coordinates": [ 112.0085, -7.8105 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B10", "lokasi": "Genangan Jl. PK Bangsa", "nama_kecamatan": "Kota", "tahun_kejadian": 2023, "tinggi_genangan_cm": 35, "kategori": "Sedang" }, "geometry": { "type": "Point", "coordinates": [ 112.0195, -7.8155 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B11", "lokasi": "Genangan Dandangan Timur", "nama_kecamatan": "Kota", "tahun_kejadian": 2023, "tinggi_genangan_cm": 30, "kategori": "Sedang" }, "geometry": { "type": "Point", "coordinates": [ 112.0165, -7.7965 ] } },
+{ "type": "Feature", "properties": { "id_titik": "B12", "lokasi": "Genangan Tosaren Kali Kresek", "nama_kecamatan": "Pesantren", "tahun_kejadian": 2021, "tinggi_genangan_cm": 40, "kategori": "Sedang" }, "geometry": { "type": "Point", "coordinates": [ 112.041, -7.8302 ] } }
+]
+}

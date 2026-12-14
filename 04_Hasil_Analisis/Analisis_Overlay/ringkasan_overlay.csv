@@ -1,0 +1,14 @@
+id_perm,nama_kawasan,nama_kecamatan,kelas_rawan,estimasi_kk,luas_terdampak_ha
+P01,Permukiman Bandar Kidul,Mojoroto,Tinggi (<=100m),1420,32.45
+P01,Permukiman Bandar Kidul,Mojoroto,Sedang (100-300m),1420,63.85
+P02,Permukiman Bandar Lor,Mojoroto,Tinggi (<=100m),1280,30.03
+P02,Permukiman Bandar Lor,Mojoroto,Sedang (100-300m),1280,61.52
+P03,Permukiman Campurejo,Mojoroto,Tinggi (<=100m),980,2.57
+P03,Permukiman Campurejo,Mojoroto,Sedang (100-300m),980,19.67
+P05,Permukiman Pocanan - Setonopande,Kota,Tinggi (<=100m),1560,1.16
+P05,Permukiman Pocanan - Setonopande,Kota,Sedang (100-300m),1560,29.49
+P06,Permukiman Ngronggo - Manisrenggo,Kota,Tinggi (<=100m),1390,7.17
+P06,Permukiman Ngronggo - Manisrenggo,Kota,Sedang (100-300m),1390,37.21
+P07,Permukiman Dandangan,Kota,Sedang (100-300m),1120,16.02
+P08,Permukiman Tosaren - Pesantren,Pesantren,Tinggi (<=100m),1180,38.64
+P08,Permukiman Tosaren - Pesantren,Pesantren,Sedang (100-300m),1180,74.83

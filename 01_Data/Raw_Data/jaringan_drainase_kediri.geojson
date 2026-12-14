@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "jaringan_drainase_kediri",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id_drain": "D01", "nama_saluran": "Drainase Jl. Dhoho - Brawijaya", "tipe": "Tertutup", "kondisi": "Sedang" }, "geometry": { "type": "LineString", "coordinates": [ [ 112.009, -7.814 ], [ 112.016, -7.814 ], [ 112.024, -7.814 ] ] } },
+{ "type": "Feature", "properties": { "id_drain": "D02", "nama_saluran": "Drainase Jl. Ahmad Yani - PK Bangsa", "tipe": "Terbuka", "kondisi": "Baik" }, "geometry": { "type": "LineString", "coordinates": [ [ 112.012, -7.82 ], [ 112.02, -7.816 ], [ 112.028, -7.81 ] ] } },
+{ "type": "Feature", "properties": { "id_drain": "D03", "nama_saluran": "Drainase Bandar Kidul - KH Agus Salim", "tipe": "Terbuka", "kondisi": "Perlu Normalisasi" }, "geometry": { "type": "LineString", "coordinates": [ [ 111.988, -7.824 ], [ 111.996, -7.823 ], [ 112.006, -7.822 ] ] } },
+{ "type": "Feature", "properties": { "id_drain": "D04", "nama_saluran": "Drainase Jl. Veteran - Supriyadi", "tipe": "Terbuka", "kondisi": "Sedang" }, "geometry": { "type": "LineString", "coordinates": [ [ 111.985, -7.804 ], [ 111.995, -7.806 ], [ 112.008, -7.808 ] ] } },
+{ "type": "Feature", "properties": { "id_drain": "D05", "nama_saluran": "Drainase Ngronggo - Perintis Kemerdekaan", "tipe": "Terbuka", "kondisi": "Perlu Normalisasi" }, "geometry": { "type": "LineString", "coordinates": [ [ 112.008, -7.83 ], [ 112.018, -7.832 ], [ 112.028, -7.834 ] ] } }
+]
+}

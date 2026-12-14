@@ -1,0 +1,20 @@
+METADATA SPASIAL - TUGAS AKHIR SIG KOTA KEDIRI
+==============================================
+Judul Dataset   : Basis Data Spasial Rawan Banjir Kota Kediri
+Cakupan Wilayah : Kota Kediri, Provinsi Jawa Timur (Kec. Mojoroto, Kec. Kota, Kec. Pesantren)
+Sistem Referensi: EPSG:4326 (WGS 84) & EPSG:32749 (WGS 84 / UTM Zone 49S)
+Format Data     : GeoJSON (.geojson), GeoPackage (.gpkg), CSV (.csv)
+Tanggal Rilis   : Desember 2026
+Sumber Primer   :
+  1. Satu Peta Kota Kediri (https://satupeta.kedirikota.go.id)
+  2. Satu Data Kota Kediri / BPBD (https://satudata.kedirikota.go.id)
+  3. Open Data Provinsi Jawa Timur (https://opendata.jatimprov.go.id)
+  4. InaRISK BNPB & BIG (https://inarisk.bnpb.go.id, https://tanahair.indonesia.go.id)
+Daftar Layer    :
+  - batas_kecamatan_kediri.geojson (Polygon, 3 fitur)
+  - batas_kelurahan_kediri.geojson (Polygon, 12 fitur representatif)
+  - sungai_brantas_kediri.geojson (LineString, 4 ruas)
+  - jaringan_drainase_kediri.geojson (LineString, 5 segmen)
+  - permukiman_kediri.geojson (Polygon, 8 klaster)
+  - titik_kejadian_banjir_digitasi.geojson (Point, 12 titik digitasi)
+  - zona_rawan_banjir_kediri.geojson (Polygon, 3 kelas: Tinggi, Sedang, Rendah)

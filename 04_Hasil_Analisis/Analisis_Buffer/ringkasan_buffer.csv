@@ -1,0 +1,9 @@
+id_sungai,nama_sungai,zona_buffer,tingkat_risiko,luas_ha
+S01,Sungai Brantas,Sempadan Kritis (50 m),Sangat Tinggi,81.19
+S02,Kali Kedak (Mojoroto),Sempadan Kritis (50 m),Sangat Tinggi,44.46
+S03,Kali Bruno (Mojoroto Utara),Sempadan Kritis (50 m),Sangat Tinggi,40.77
+S04,Kali Kresek (Pesantren-Kota),Sempadan Kritis (50 m),Sangat Tinggi,60.18
+S01,Sungai Brantas,Zona Luapan (100 m),Tinggi,163.94
+S02,Kali Kedak (Mojoroto),Zona Luapan (100 m),Tinggi,90.48
+S03,Kali Bruno (Mojoroto Utara),Zona Luapan (100 m),Tinggi,83.12
+S04,Kali Kresek (Pesantren-Kota),Zona Luapan (100 m),Tinggi,121.94
