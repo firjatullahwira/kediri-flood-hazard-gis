@@ -8,7 +8,7 @@
 Spatial analysis, PostGIS geodatabase modeling, cartographic layout, and interactive Leaflet WebGIS for **flood hazard mapping in Kediri City, East Java, Indonesia**, built using official Indonesian government (`go.id`) open data.
 
 - **Author:** Firjatullah Wira Aptanta (`3125600009`)
-- **Repository:** [firjatullah/kediri-flood-hazard-gis](https://github.com/firjatullah/kediri-flood-hazard-gis)
+- **Repository:** [firjatullah/kediri-flood-hazard-gis](https://github.com/firjatullahwira/kediri-flood-hazard-gis)
 - **Live WebGIS:** [View Interactive Map](https://firjatullahwira.github.io/kediri-flood-hazard-gis/05_WebGIS/source_code/) *(enable GitHub Pages on `main / (root)`)*
 
 ---
