@@ -9,7 +9,7 @@ Spatial analysis, PostGIS geodatabase modeling, cartographic layout, and interac
 
 - **Author:** Firjatullah Wira Aptanta (`3125600009`)
 - **Repository:** [firjatullah/kediri-flood-hazard-gis](https://github.com/firjatullah/kediri-flood-hazard-gis)
-- **Live WebGIS:** [View Interactive Map](https://firjatullah.github.io/kediri-flood-hazard-gis/05_WebGIS/source_code/) *(enable GitHub Pages on `main / (root)`)*
+- **Live WebGIS:** [View Interactive Map](file:///C:/Users/LENOVO%20LOQ/Documents/3125600009_Firjatullah%20Wira%20Aptanta_TugasAkhir_SIG_Kediri_Banjir/05_WebGIS/source_code/index.html) *(enable GitHub Pages on `main / (root)`)*
 
 ---
 
